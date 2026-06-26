@@ -1,0 +1,25 @@
+# Dados brutos e processados — NÃO subir ao GitHub
+data/*.parquet
+data/*.csv
+data/*.xlsx
+
+# Dados sensíveis / modelos pesados
+models/
+*.pkl
+
+# Outputs de notebooks — stripped pelo nbstripout, mas por segurança
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.env
+venv/
+.venv/
+
+# Sistema
+.DS_Store
+Thumbs.db
